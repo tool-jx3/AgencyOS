@@ -1,0 +1,1332 @@
+[
+  {
+    "title": "可購買補給",
+    "summary": "可使用嘉獎購買的補給品。",
+    "page": "128"
+  },
+  {
+    "title": "CEO執行長",
+    "summary": "在這個複雜且多變的世界中，充滿了艱難的抉擇。",
+    "page": "106"
+  },
+  {
+    "title": "R&D研發",
+    "summary": "三角機構需要具有創造力和新穎思維的人，來塑造未來世界。",
+    "page": "102"
+  },
+  {
+    "title": "Barista咖啡師",
+    "summary": "咖啡師深諳：只要有笑容，一天就能有個好開始；而當笑容不足時，咖啡因也能成為絕佳替代。",
+    "page": "104"
+  },
+  {
+    "title": "Gravedigger掘墓人",
+    "summary": "掘墓人是夜幕中默默無聞的英雄。",
+    "page": "110"
+  },
+  {
+    "title": "Hotline客服",
+    "summary": "有些人只能“聽”，客服卻會真正“傾聽”。",
+    "page": "114"
+  },
+  {
+    "title": "Intern實習生",
+    "summary": "未付薪的實習生是任何組織正常運作的關鍵。",
+    "page": "108"
+  },
+  {
+    "title": "PR公關",
+    "summary": "三角機構經常需要能巧妙解釋異常效應、並將憂心的目擊者引導至“正確”結論的人。",
+    "page": "100"
+  },
+  {
+    "title": "Reception前台接待",
+    "summary": "正如每個故事都有一個開端，每個想法都有一次起源，三角機構的大樓也必須擁有符合消防法規的入口與出口。",
+    "page": "112"
+  },
+  {
+    "title": "Clown小丑",
+    "summary": "對三角機構而言，小丑就是仁慈的天使。",
+    "page": "116"
+  },
+  {
+    "title": "Pursued被追捕者",
+    "summary": "被追捕者一直在逃避過去。",
+    "page": "84"
+  },
+  {
+    "title": "Newborn新生者",
+    "summary": "無論是剛出殼、剛啟動、還是剛抵達我們這片土地，新生者特工對現代生活都不夠熟悉。",
+    "page": "90"
+  },
+  {
+    "title": "Creature異類",
+    "summary": "厭倦了居於社會邊緣，異類特工選擇離開自己的家園，融入現代世界。",
+    "page": "96"
+  },
+  {
+    "title": "Overbooked卷王",
+    "summary": "卷王出於自豪或必需，在平凡世界中另謀一職。",
+    "page": "82"
+  },
+  {
+    "title": "Star明星",
+    "summary": "憑藉天賦、能力或與生俱來的魅力，明星特工無論走到哪裡都能輕易地贏得人們的喜愛與崇拜。",
+    "page": "86"
+  },
+  {
+    "title": "Struggling底層草根",
+    "summary": "背負巨額債務、接連不斷的開銷，或缺乏收入來源——對於拮据者特工而言，日常花銷永遠無法做到收支平衡。",
+    "page": "88"
+  },
+  {
+    "title": "Romantic戀愛腦",
+    "summary": "對於浪漫主義者而言，“墜入愛河”是一件無比輕而易舉的事，無論好壞都在頃刻之間發生。",
+    "page": "92"
+  },
+  {
+    "title": "Backbone頂梁柱",
+    "summary": "無論是個書友會，還是一個政治家族，頂梁柱總是領導著一批擁有明確目標且忠誠的成員。",
+    "page": "94"
+  },
+  {
+    "title": "Caretaker看護人",
+    "summary": "看護人與同行的依賴對象之間有著深厚的羈絆，他們在工作中彼此學習、共同成長。",
+    "page": "80"
+  },
+  {
+    "title": "Drain汲取",
+    "summary": "異常 永遠無法滿足的渴望，溫柔的話語反而讓你感到空虛，和無窮的興趣。",
+    "page": "64"
+  },
+  {
+    "title": "Growth生長",
+    "summary": "異常 不可戰勝的英雄。",
+    "page": "68"
+  },
+  {
+    "title": "Timepiece時計",
+    "summary": "異常 無盡的上學日。",
+    "page": "66"
+  },
+  {
+    "title": "Catalogue目錄",
+    "summary": "異常 每個雞蛋裡都有兩個蛋黃。",
+    "page": "62"
+  },
+  {
+    "title": "Absence缺失",
+    "summary": "異常 無人騎乘的鞦韆輕輕搖擺。",
+    "page": "76"
+  },
+  {
+    "title": "Whisper低語",
+    "summary": "異常 那些美好的情感，在訴說間變得扭曲；隨意的對話，升級成激烈的爭執；最後的告別，被噪音淹沒。",
+    "page": "60"
+  },
+  {
+    "title": "Dream夢境",
+    "summary": "異常 床腳下的怪物。",
+    "page": "72"
+  },
+  {
+    "title": "GUN槍械",
+    "summary": "異常 一句話終結了。",
+    "page": "70"
+  },
+  {
+    "title": "Manifold流形",
+    "summary": "異常 沒有出路的迷宮。",
+    "page": "74"
+  },
+  {
+    "title": "混沌",
+    "summary": "混沌（Chaos） 直接影響現實總是伴隨著風險，即便是局方也不例外。",
+    "page": "33"
+  },
+  {
+    "title": "角色素質",
+    "summary": "素質（Qualities） 局方已將所有可能的行動（包括你的異常行為）歸類為九項理想素質。",
+    "page": "34"
+  },
+  {
+    "title": "遊戲基本",
+    "summary": "異常回收任務流程 -- 晨會 特工小組的指揮官將介紹任務開始前的日常場景，以再現你們執行一般性事務或維繫平凡關係的時間片段。",
+    "page": "20"
+  },
+  {
+    "title": "異常能力",
+    "summary": "所有特工都是共振者（Resonants），這意味著他們都與一個獨特的異常綁定。",
+    "page": "44"
+  },
+  {
+    "title": "現實改寫請求",
+    "summary": "除了你們這些特工的辛勤工作與堅定不移的奉獻，局方在維護現實方面最強大的工具便是悄然地改寫近期過去的能力。",
+    "page": "40"
+  },
+  {
+    "title": "現實細節",
+    "summary": "在機構中，我們理解你可能擁有你關心的人、地點和機構。",
+    "page": "132"
+  },
+  {
+    "title": "工作生活平衡",
+    "summary": "花費時間 每位外勤特工在其外勤生涯結束前，都獲得 30 個抽象的時間單位供其使用。",
+    "page": "122"
+  },
+  {
+    "title": "異常收容",
+    "summary": "一旦確認了異常的焦點並進入其域界，要使目標異常平息並順利封存於常規公事包，通常可以採取以下幾種方法： 暫時滿足其焦點（使其進入滿足狀態） 說服其行為無效或適得其反（使其陷入困惑） 移除導致異常產生的核心因素（使其陷入絕望） 在 “一次完美的任務” 中，特工們選擇了第一種方法，通過製作完美三明治暫時滿足異常的焦點。",
+    "page": "26"
+  },
+  {
+    "title": "其他類型任務",
+    "summary": "其他任務機會（Alternate Mission-pportunities） 異常回收並不是唯一的任務類型！根據你所在分部的運作效率、地理位置及政治環境，你的指揮官（GM）可能會派遣特工小隊執行以下特殊任務之一： -- 清理行動（Clean-Up） 當異常自行銷毀或被其他特工小隊收容，但遺留了大量鬆散端時，局方可能會指派特工追蹤相關人員，並控制危險資訊的傳播。",
+    "page": "29"
+  },
+  {
+    "title": "解決玩家衝突",
+    "summary": "衝突解決（Conflict Resolution） 特工和玩家都有各自的個性，這意味著他們偶爾會發生分歧。",
+    "page": "48"
+  },
+  {
+    "title": "任務報告",
+    "summary": "任務報告（The Mission Report） 每次執行任務時，特工小隊必須填寫任務報告並提交存檔。",
+    "page": "31"
+  },
+  {
+    "title": "三重升華",
+    "summary": "當你在未進行任何調整的情況下擲出恰好三個 3，你將完美引導機構的力量，進入三重升華（Triscendence）狀態！ 三重升華的效果： 擲骰自動成功，無需任何額外調整。",
+    "page": "36"
+  },
+  {
+    "title": "使用四面骰子",
+    "summary": "使用四面骰（Using Four-sided Dice） 我們的宇宙充滿了相互競爭的利益。",
+    "page": "32"
+  },
+  {
+    "title": "傷害",
+    "summary": "執行任務時，你將不可避免地遭遇危險或致命情況。",
+    "page": "46"
+  },
+  {
+    "title": "最佳表現獎",
+    "summary": "你的晉升資格不僅取決於你私下的工作表現；我們也會監控你與他人合作的情況。",
+    "page": "134"
+  },
+  {
+    "title": "嘉獎和處分",
+    "summary": "特工績效評估 -- 嘉獎（Commendations） 嘉獎代表你在任務中表現出色。",
+    "page": "28"
+  },
+  {
+    "title": "界定普通",
+    "summary": "什麼是“普通”事物？ 異常現象（Anomalies）是一個非常特殊的概念：它們是由於觀察而引起的現實扭曲。",
+    "page": "55"
+  },
+  {
+    "title": "入職問卷",
+    "summary": "你的回答將幫助外勤小隊更好地了解你，並確保你對自己也有更清晰的認識。",
+    "page": "118"
+  },
+  {
+    "title": "異常",
+    "summary": "異常現象是對現實最大的威脅，它們滲透到存在的每一個角落。",
+    "page": "24"
+  },
+  {
+    "title": "現實身份",
+    "summary": "現實 你的“現實”描述了你加入機構時的歷史、既往境遇與當前狀態。",
+    "page": "78"
+  },
+  {
+    "title": "啟動流程",
+    "summary": "你與一個特定角色關係密切：外勤小隊的總經理。",
+    "page": "185"
+  },
+  {
+    "title": "確定總部位置",
+    "summary": "確定你的區域 首先，你的外勤小組需要確認所屬分部負責的區域。",
+    "page": "54"
+  },
+  {
+    "title": "職能",
+    "summary": "你的職能是構成 ARC 的第三部分，同時也是最重要的一環。",
+    "page": "98"
+  },
+  {
+    "title": "確定特工的ARC",
+    "summary": "構建你的特工 ARC 現在，是時候選擇構成 <你/你的角色> 的要素了。",
+    "page": "56"
+  },
+  {
+    "title": "裁決與評估",
+    "summary": "裁決 所以你想成為一個“好 GM”嗎？這裡有一些其他基本要點需要記住。",
+    "page": "188"
+  },
+  {
+    "title": "玩家缺席",
+    "summary": "最後：如果某個特工必須錯過一場任務，你不必取消整個班次。",
+    "page": "194"
+  },
+  {
+    "title": "混沌和小型異常",
+    "summary": "如何使用混沌——什麼是小型異常？",
+    "page": "155"
+  },
+  {
+    "title": "陣營",
+    "summary": "陣營 有助於賦予你所屬分部區域獨特個性——並成為反派不斷出現的來源——的一種方式，是列出該區域內的各種組織和社區。",
+    "page": "181"
+  },
+  {
+    "title": "早會",
+    "summary": "當你的特工在調查任務中奔波時，他們將決定自己的行動路線和交談對象。",
+    "page": "182"
+  },
+  {
+    "title": "善後任務",
+    "summary": "善後任務總是源於某個事件，該事件製造了大量鬆散端。",
+    "page": "176"
+  },
+  {
+    "title": "創建異常",
+    "summary": "焦點：它執著於什麼？ 衝動：它會做什麼？ 領域：它的位置在哪裡？ 歷史：它是如何誕生的？ 外觀：它看起來是什麼樣的？ 精心製作的異常現象會促使特工們 解開謎團、克服挑戰，並透過做出艱難的選擇來了解自己。",
+    "page": "151"
+  },
+  {
+    "title": "對異常處理方式",
+    "summary": "消滅（公司）-更多後續和更強的特工 捕獲（現實）-更安全的現實和更靈活的特工進程 解放（異常）-更多可用能力和更大的異常社區 讓玩家產生不同方向的需求。",
+    "page": "172"
+  },
+  {
+    "title": "市場破壞任務",
+    "summary": "市場破壞 正如在任何行業中一樣，異常封存與研究的世界也可能變得競爭激烈。",
+    "page": "179"
+  },
+  {
+    "title": "鬆散端和天氣時間",
+    "summary": "揭示 在其最安全的狀態下，現實就像一幅空白的掛毯，由許多散漫的思維精心編織而成。",
+    "page": "164"
+  },
+  {
+    "title": "I1",
+    "summary": "這是我做的！（I Made This） 觸摸某件作品、獎盃，或其他象徵他人成就的物品，並與目標進行眼神交流。",
+    "page": "227"
+  },
+  {
+    "title": "I8",
+    "summary": "影響者（Influencer） 當你使用 “再來一點？”（Would You Like Some More?） 時，目標的渴望不再局限於他們剛剛享受過的事物。",
+    "page": "230"
+  },
+  {
+    "title": "I2",
+    "summary": "我剛剛還拿著呢！（I Swear I Just Had It） 當有人即將與某個物體互動（如遙控器、門、飛機等），拍一下自己的口袋並進行 欺瞞（Subtlety） 檢定。",
+    "page": "227"
+  },
+  {
+    "title": "I3",
+    "summary": "我去後面看看（I’ll Check in the Back） 伸手觸及某人的心臟，並進行 共情（Empathy） 檢定。",
+    "page": "228"
+  },
+  {
+    "title": "I10",
+    "summary": "它有口袋（It Has Pockets） 你可以將物體吸收進自己的身體， 在它們完全或部分進入你體內的情況下操縱它們。",
+    "page": "230"
+  },
+  {
+    "title": "I4",
+    "summary": "如果我有……（If I Only Had…） 每個人都缺失些什麼，你可以決定他們缺少的是什麼。",
+    "page": "228"
+  },
+  {
+    "title": "I6",
+    "summary": "壁櫥裡的怪物（In the Closet, Under the Bed） 怪物無處不在，它們隱藏在光明之中。",
+    "page": "262"
+  },
+  {
+    "title": "I9",
+    "summary": "鐵胃（Iron Stomach） 你的“私人空間（Personal Space）”能力現在不再需要呼吸，也不需要擲骰。",
+    "page": "251"
+  },
+  {
+    "title": "I5",
+    "summary": "衝動購買（Impulse Buy） 你可以使用 通用管理員工具包（General Manager Toolkit） 中的次級異常（Minor Anomaly） 創造規則。",
+    "page": "229"
+  },
+  {
+    "title": "I7",
+    "summary": "無法逃脫的引力（Inescapable Orbit） 你的引力將命運扭曲，讓你的願望吸引到自己身邊。",
+    "page": "251"
+  },
+  {
+    "title": "E3",
+    "summary": "親愛的特工， 懷著沉重的心情，我們必須宣布你的僱傭關係即刻終止。",
+    "page": "216"
+  },
+  {
+    "title": "E2",
+    "summary": "你好，玩家。",
+    "page": "216"
+  },
+  {
+    "title": "E1",
+    "summary": "終焉使者（Endbringer） 你看到了終結的來臨，你看到了避免它的可能性。",
+    "page": "216"
+  },
+  {
+    "title": "S7",
+    "summary": "技能傳輸（SKILL TK） 在每次任務開始時，在簡報結束前的某個時間點， 選擇一個來自任何桌面角色扮演遊戲（Tabletop Role-Playing Game, TTRPG）的技能、能力或物品的描述文本。",
+    "page": "265"
+  },
+  {
+    "title": "S16",
+    "summary": "縫合（Stitch） 選擇你可以看到或感知到的一個邊緣（如屋頂、門框、桌面、磚塊、紙張）。",
+    "page": "268"
+  },
+  {
+    "title": "S5",
+    "summary": "看看你贏了什麼（See What You’ve Won） 需要什麼？任何東西？ 揮舞你的手臂，華麗地一擺，進行 堅持（Persistence） 檢定。",
+    "page": "264"
+  },
+  {
+    "title": "S2",
+    "summary": "拯救一匹馬（Save a Horse） 瞄準你的“槍（Gun）”朝向任何目的地，進行 主動（Initiative） 檢定。",
+    "page": "263"
+  },
+  {
+    "title": "S19",
+    "summary": "共鳴之痛（Sympathetic Pain） 每當某件事傷害或損害你（即使該傷害被重定向、抵抗，或導致你的死亡）， 微笑並進行 縝密（Attentiveness） 檢定。",
+    "page": "69"
+  },
+  {
+    "title": "S13",
+    "summary": "基因拼接（Splice） 當你握住一個昏迷或死亡的目標時， 將他們完全融合進你的身體，並進行 欺瞞（Subtlety） 檢定。",
+    "page": "269"
+  },
+  {
+    "title": "S15",
+    "summary": "盜取（Steal） 每當你“借用（Borrow）”某樣東西時， 你會以物理形式獲得該物品的實體複製品。",
+    "page": "267"
+  },
+  {
+    "title": "S11",
+    "summary": "靈魂送行（Spirit Away） 當你附近的某人即將因任何原因（包括你）受傷或死亡時， 你可以進行 主動（Initiative） 檢定。",
+    "page": "266"
+  },
+  {
+    "title": "S9",
+    "summary": "需要組裝（Some Assembly Required） 拿取任意數量你“借來（Borrowed）”或“偷走（Stolen）”的東西， 並將它們與任意數量的其他物品拼湊在一起。",
+    "page": "265"
+  },
+  {
+    "title": "S10",
+    "summary": "聲音屏障（Sound Barrier） 你的話語可以抵消痛苦。",
+    "page": "266"
+  },
+  {
+    "title": "S17",
+    "summary": "流彈（Stray Bullet） 舉槍朝空中射擊。",
+    "page": "268"
+  },
+  {
+    "title": "S14",
+    "summary": "孢子（Spores） 你可以製造自己微小的孢子。",
+    "page": "267"
+  },
+  {
+    "title": "S18",
+    "summary": "吞噬星辰（Swallowing a Star） 用某種更加密集的東西取代你的心臟。",
+    "page": "268"
+  },
+  {
+    "title": "S12",
+    "summary": "森林之靈（Spirit of the Forest） 成為一株植物。",
+    "page": "266"
+  },
+  {
+    "title": "S6",
+    "summary": "六發左輪（Six Shooter） 它永遠是上膛的。",
+    "page": "264"
+  },
+  {
+    "title": "S4",
+    "summary": "安全連接（Secure Connection） 選擇兩個有思維的目標（你可以是其中之一）。",
+    "page": "264"
+  },
+  {
+    "title": "S3",
+    "summary": "薛丁格效應（Schrödinger Effect） 如果你沒有被直接觀察到，你對世界而言便不存在。",
+    "page": "264"
+  },
+  {
+    "title": "S8",
+    "summary": "詩歌猛擊（Slam Poetry） 誰說言語不會傷人？ 背誦兩句你從未用於此能力的極其糟糕的詩句，進行 活力（Dynamism） 檢定。",
+    "page": "265"
+  },
+  {
+    "title": "S1",
+    "summary": "沙塵暴（Sandstorm） 如果你的沙袋不在手邊，問別人要一個。",
+    "page": "263"
+  },
+  {
+    "title": "V2",
+    "summary": "你好，玩家！ 你一定能感覺到，這場突破。",
+    "page": "276"
+  },
+  {
+    "title": "V1",
+    "summary": "隱匿之地（Vale） 當你想讓一個地方變得更神秘時，站在外面並進行 氣質（Presence） 檢定。",
+    "page": "275"
+  },
+  {
+    "title": "K1",
+    "summary": "異常公事包（The Abnormal Briefcase） 異常公事包具備普通公事包的所有功能，但…… -- 特殊能力： 當你領取因捕獲異常（Anomaly）而獲得的獎勵後， 你可以啟用公事包的隱藏能力。",
+    "page": "238"
+  },
+  {
+    "title": "F9",
+    "summary": "你可以抓取任何你能看到的無生命物體，並進行 縝密（Attentiveness） 檢定。",
+    "page": "219"
+  },
+  {
+    "title": "F10",
+    "summary": "未來由我們的想像塑造。",
+    "page": "219"
+  },
+  {
+    "title": "F7",
+    "summary": "焦點小組（Focus Group） 當你使用 “你的最佳自我（Your Best Self）” 時，你可以同時找到你所在執行小隊（Field Team）每個成員的 1 個替代版本。",
+    "page": "218"
+  },
+  {
+    "title": "F5",
+    "summary": "你的身體可以調整密度和內部結構，形成一層額外的護甲，而外形保持不變。",
+    "page": "218"
+  },
+  {
+    "title": "F1",
+    "summary": "你現在可以隨時召喚一台拍立得相機，並用它拍攝任何物體或建築，然後進行 欺瞞（Subtlety） 檢定。",
+    "page": "205"
+  },
+  {
+    "title": "F2",
+    "summary": "你確認了兩個與你極其相似的自己，它們與你足夠接近，以至於能夠共享心靈連接。",
+    "page": "217"
+  },
+  {
+    "title": "F3",
+    "summary": "每個人的時間都是有限的。",
+    "page": "104"
+  },
+  {
+    "title": "F11",
+    "summary": "如果某人已死，你可以與他們交談。",
+    "page": "220"
+  },
+  {
+    "title": "F6",
+    "summary": "你可以融入地面，然後進行 欺瞞（Subtlety） 檢定。",
+    "page": "218"
+  },
+  {
+    "title": "F8",
+    "summary": "無論何處，皆近在咫尺 如果你曾去過某個地方，它就永遠在你附近。",
+    "page": "218"
+  },
+  {
+    "title": "F4",
+    "summary": "你沒有速度限制，每一個終結，都是一次離場。",
+    "page": "217"
+  },
+  {
+    "title": "A8",
+    "summary": "進行 欺瞞（Duplicity）檢定。",
+    "page": "203"
+  },
+  {
+    "title": "A7",
+    "summary": "親愛的特工， 我們懷著沉重的心情通知您，您的僱傭關係即刻終止。",
+    "page": "203"
+  },
+  {
+    "title": "A12",
+    "summary": "事後再問 在你殺死或消滅（Eliminate） 某人後的最長一小時內，你可以直接與他們對話，就像他們仍然在場一樣。",
+    "page": "204"
+  },
+  {
+    "title": "A9",
+    "summary": "選擇一件你鍾愛的物品，並賦予它終極的便利性。",
+    "page": "204"
+  },
+  {
+    "title": "A3",
+    "summary": "恭喜你，特工！ 你對機構使命的投入已經被團隊注意到，我們很高興宣布你的首次晉升！機構對你未來的持續成功寄予厚望。",
+    "page": "202"
+  },
+  {
+    "title": "A4",
+    "summary": "命運隨你的意志展開。",
+    "page": "202"
+  },
+  {
+    "title": "A2",
+    "summary": "終極漣漪槍Ripple Gun Ultima 一件蘊含驚人力量的遺物 結合了 漣漪槍 的現實穩定特性與 終極之刃 震撼天地的威力，漣漪槍·終極（Ripple Gun Ultima）是一種虛構的武器，其設計目的在於淘汰意志薄弱的特工，例如你自己。",
+    "page": "201"
+  },
+  {
+    "title": "A6",
+    "summary": "你已對一切傷害免疫， 除了唯一的一種致命弱點。",
+    "page": "203"
+  },
+  {
+    "title": "A5",
+    "summary": "你能夠看見兩種想法之間最短的距離。",
+    "page": "202"
+  },
+  {
+    "title": "A11",
+    "summary": "你總能融入其中 對一個目標說出任意一句話，然後進行 欺瞞（Duplicity）檢定。",
+    "page": "204"
+  },
+  {
+    "title": "A10",
+    "summary": "視角轉換 當使用 強制透視（Forced Perspective） 時，你可以自由地調整受影響物體的大小，使其符合當前觀察者的視角感知。",
+    "page": "204"
+  },
+  {
+    "title": "C8",
+    "summary": "你創造並獲得了一件強大的神器：時鐘之麵（Clock Face）。",
+    "page": "205"
+  },
+  {
+    "title": "C6",
+    "summary": "你可以指定一個你所在的空間，並留下持久的印記。",
+    "page": "209"
+  },
+  {
+    "title": "C9",
+    "summary": "附帶損害（Collateral Damage） 當一個效果本應消滅（Eliminate） 一個目標時，你可以選擇讓該效果改為消滅一個空間範圍。",
+    "page": "210"
+  },
+  {
+    "title": "C7",
+    "summary": "你可以將一名普通目標推過某個門檻，並進行 欺瞞（Duplicity） 檢定。",
+    "page": "209"
+  },
+  {
+    "title": "C10",
+    "summary": "當你被敵人攻擊時，承受這一擊，然後進行 活力（Dynamism） 檢定。",
+    "page": "210"
+  },
+  {
+    "title": "C5",
+    "summary": "在每次任務開始時，簡報結束前的任何時刻，秘密寫下最多六個不同的 “三詞短語”（例如：“所以我說”、 “我的土豚笑了”、 “直到最後” 等）。",
+    "page": "209"
+  },
+  {
+    "title": "C3",
+    "summary": "選擇你的兩個拼接體（Splices），想像它們合二為一的可能性。",
+    "page": "208"
+  },
+  {
+    "title": "C4",
+    "summary": "可以理解的決定，特工。",
+    "page": "208"
+  },
+  {
+    "title": "C1",
+    "summary": "“能讓我試試嗎？” 嘗試永遠不會有壞處。",
+    "page": "207"
+  },
+  {
+    "title": "C2",
+    "summary": "當你開口，他們別無選擇，只能聆聽。",
+    "page": "208"
+  },
+  {
+    "title": "X1",
+    "summary": "我感到寬慰。",
+    "page": "283"
+  },
+  {
+    "title": "X3",
+    "summary": "你好，玩家。",
+    "page": "286"
+  },
+  {
+    "title": "X2 賽風商店",
+    "summary": "太棒了！你做得真好。",
+    "page": "285"
+  },
+  {
+    "title": "Z3",
+    "summary": "Chair 一扇守護著長久封閉樓梯間的門吱呀作響地打開，邀請你上行。",
+    "page": "293"
+  },
+  {
+    "title": "Z2",
+    "summary": "The Emergency 與你離別，三角機構的隱約威脅依舊縈繞在你的記憶中。",
+    "page": "291"
+  },
+  {
+    "title": "Z1",
+    "summary": "Unstoppable 好吧，我們早就料到這一刻會到來，現在已無回頭路。",
+    "page": "43"
+  },
+  {
+    "title": "O2",
+    "summary": "通曉萬語（Omnilingual） 你掌握所有人類語言。",
+    "page": "247"
+  },
+  {
+    "title": "O8",
+    "summary": "自由了。",
+    "page": "249"
+  },
+  {
+    "title": "O1",
+    "summary": "當有人向您講解某項技能、手藝、流程或計劃時，您可以打斷他們並說：“好，我懂了。",
+    "page": "246"
+  },
+  {
+    "title": "O5",
+    "summary": "萬中一（One-In-All） 你與自身潛能的連接，使你的替代自我可以取代任何你遇見的人。",
+    "page": "251"
+  },
+  {
+    "title": "O4",
+    "summary": "你好，玩家。",
+    "page": "247"
+  },
+  {
+    "title": "O7",
+    "summary": "過熱（Overheat） 溫度只是速度的另一種表現形式。",
+    "page": "248"
+  },
+  {
+    "title": "O3",
+    "summary": "似曾相識的面孔（One of Those Faces） 與你交談時，掩飾表情，並進行 欺瞞（Duplicity） 檢定。",
+    "page": "247"
+  },
+  {
+    "title": "O6",
+    "summary": "只有 XX 世代的孩子記得（Only XXs Kids Remember） 想像一個虛構作品、事件或產品，它可以是真實的，也可以是不存在的。",
+    "page": "5"
+  },
+  {
+    "title": "L7",
+    "summary": "大廳漫步者（Lobby Walker） 在現實之外，還有一個平行空間，被機構（Agency）稱為“大廳（Lobby）”。",
+    "page": "275"
+  },
+  {
+    "title": "L5",
+    "summary": "小手（Little Hand） 你創造並可以使用一件強大的神器：“小手（Little Hand）”。",
+    "page": "237"
+  },
+  {
+    "title": "L2",
+    "summary": "讓我幫你撿起來（Let Me Get That For You） 當某人掉落某物時，你可以進行 欺瞞（Duplicity） 檢定。",
+    "page": "63"
+  },
+  {
+    "title": "L9",
+    "summary": "隱於人群（Lost in the Crowd） 每當你進入 6 人及以上的群體時，你會立即“成為”這群人中的每一個人。",
+    "page": "238"
+  },
+  {
+    "title": "L8",
+    "summary": "失物招領（Lost and Found） 許多被忽視的物品都會掉入大廳。",
+    "page": "238"
+  },
+  {
+    "title": "L11",
+    "summary": "你好，玩家。",
+    "page": "125"
+  },
+  {
+    "title": "L4",
+    "summary": "限時搶購（Limited Time Only） 是時候來一場限時清倉了！ 在物品下點燃一根火柴，並進行 專業（Professionalism） 檢定。",
+    "page": "229"
+  },
+  {
+    "title": "L1",
+    "summary": "電影世界（La-La Land） 讓現實模仿藝術。",
+    "page": "235"
+  },
+  {
+    "title": "L6",
+    "summary": "活體護甲（Living Armor） 重塑你的身體，徹底包覆目標。",
+    "page": "237"
+  },
+  {
+    "title": "L3",
+    "summary": "派對靈魂（Life of the Party） 無論身處何地，你都會讓派對開始！ 做點什麼來活躍氣氛，並進行 氣質（Presence） 檢定。",
+    "page": "207"
+  },
+  {
+    "title": "L10",
+    "summary": "他們不會告訴你，但我剛剛得到了消息——三角機構已經關閉了他們為你做過的唯一一件好事：你的生命保險中的復活功能。",
+    "page": "133"
+  },
+  {
+    "title": "W4",
+    "summary": "我們都去了哪裡（Where We All Go） 將你的靈魂注入槍中，進入被消滅（Eliminated）之物存放的空間，進行 專業（Professionalism） 檢定。",
+    "page": "271"
+  },
+  {
+    "title": "W1",
+    "summary": "喚醒之聲（Wake-Up Call） 世間只有兩種狀態：沉睡與清醒。",
+    "page": "252"
+  },
+  {
+    "title": "W7",
+    "summary": "可惜你讓事情走到了這一步。",
+    "page": "165"
+  },
+  {
+    "title": "W6",
+    "summary": "緊迫之地（The Urgency’s Location） -- “好吧，GM，他們成功了。",
+    "page": "279"
+  },
+  {
+    "title": "W8",
+    "summary": "太不可思議了，特工！ 執行副總裁這個頭銜由寥寥無幾的人獲得，並且能保住的人更少。",
+    "page": "280"
+  },
+  {
+    "title": "W11",
+    "summary": "如果我是你，我不會這麼做 你的槍現在可以潛入他人的思想。",
+    "page": "71"
+  },
+  {
+    "title": "W10",
+    "summary": "最糟糕的聚會 當你真的想要毀掉某人的一天時，打開他們附近的一扇門，並投擲 縝密 檢定。",
+    "page": "97"
+  },
+  {
+    "title": "W3",
+    "summary": "當它被創作時（When It Was Written） 當有人引用或展示一件作品（如藝術、商業、潮流等）時，你可以追溯它的創作歷程。",
+    "page": "67"
+  },
+  {
+    "title": "W5",
+    "summary": "你曾是誰（Who You Used to Be） 你可以使用消極迴響（Negatives）作用於在場之人，並從他們的視角審視他們的過往。",
+    "page": "77"
+  },
+  {
+    "title": "W2",
+    "summary": "我都做了什麼？（What Have I Done?） 已經有足夠的殺戮了。",
+    "page": "210"
+  },
+  {
+    "title": "W9",
+    "summary": "順勢而行 沙岸的邊緣如同海浪般模糊。",
+    "page": "263"
+  },
+  {
+    "title": "H2",
+    "summary": "靜默時刻（Hush） 安靜的時間開始了。",
+    "page": "266"
+  },
+  {
+    "title": "H4",
+    "summary": "終於。",
+    "page": "179"
+  },
+  {
+    "title": "H5",
+    "summary": "你好，玩家。",
+    "page": "125"
+  },
+  {
+    "title": "H3",
+    "summary": "令人失望的決定，特工。",
+    "page": "224"
+  },
+  {
+    "title": "H1",
+    "summary": "習慣塑造（Habit Forming） 在目標大腦中創造新的神經通路。",
+    "page": "202"
+  },
+  {
+    "title": "Q3",
+    "summary": "你的奉獻讓我們非常感激，特工。",
+    "page": "231"
+  },
+  {
+    "title": "Q2",
+    "summary": "謝謝你。",
+    "page": "118"
+  },
+  {
+    "title": "J？",
+    "summary": "工作檯（Job Desk） - 退休選項 糟糕透頂！從我們把你的思想像果凍管一樣吸走的那一刻起，我們就知道你是個冤大頭。",
+    "page": "230"
+  },
+  {
+    "title": "J2",
+    "summary": "重大勝利！ 從你被錄用那一刻起，我們就知道，總有一天你會成為我們職場家庭中不可替代的一員。",
+    "page": "231"
+  },
+  {
+    "title": "J1",
+    "summary": "恰好是你想要的（Just What You Wanted） 與他人一起，從現實的道具桌上抓取某件物品。",
+    "page": "63"
+  },
+  {
+    "title": "J3",
+    "summary": "一個幾乎平庸的員工也值得得到恰當的讚美：太棒了！ 到現在，你應該已經充分意識到那些可怕力量的真正規模——它們正威脅著顛覆現實那脆弱的平衡。",
+    "page": "232"
+  },
+  {
+    "title": "J4",
+    "summary": "終結（The End） 終結是一項特殊任務，僅對持有“終焉使者（Endbringer）”的特工開放。",
+    "page": "215"
+  },
+  {
+    "title": "P10",
+    "summary": "口袋星辰（Pocket Stars） 每個人都是星辰，而你是一座行走的星系。",
+    "page": "252"
+  },
+  {
+    "title": "P5",
+    "summary": "永久轉移（Permanent Transfer） 在使用“你的最佳自我（Your Best Self）”後， 你可以邀請你的替代版本留在這個現實世界，成為永久存在的一部分。",
+    "page": "217"
+  },
+  {
+    "title": "P12",
+    "summary": "私人頻道（Private Channel） 打開信箱、調節對講機的撥盤，或撥打一個電話號碼，並進行 主動（Initiative） 檢定。",
+    "page": "253"
+  },
+  {
+    "title": "P8",
+    "summary": "吹笛人（Piper） 邀請某個角色或物品，從你正在互動的藝術作品或小說中進入現實世界。",
+    "page": "73"
+  },
+  {
+    "title": "P11",
+    "summary": "正在此刻（Precisely When I Mean To） 任何時候你和你的盟友前往新的地點，你可以選擇讓所有人到達該地點的“昨天”或“明天”。",
+    "page": "253"
+  },
+  {
+    "title": "P4",
+    "summary": "完美回擊（Perfect Comeback） 當某人或某物試圖對你造成傷害、傷害你的感情，或者開始做你想阻止的事情時， 你知道該說什麼。",
+    "page": "61"
+  },
+  {
+    "title": "P6",
+    "summary": "個人空間（Personal Space） 深吸一口氣並屏住呼吸。",
+    "page": "230"
+  },
+  {
+    "title": "P14",
+    "summary": "公共領域（Public Domain） 當你使用“戲劇術（Dramaturg）”時， 你的“面具（Mask）”可以賦予目標某個神話或虛構角色的人格與知識。",
+    "page": "215"
+  },
+  {
+    "title": "P3",
+    "summary": "殺人者是人（People Kill People） 賦予目標你的“槍（Gun）”之力。",
+    "page": "214"
+  },
+  {
+    "title": "P7",
+    "summary": "私人儲藏（Personal Stash） 你可能會需要某些東西！ 你獲得一個“私人儲藏（Personal Stash）”，可用於存放你的異常能力創造的物品。",
+    "page": "251"
+  },
+  {
+    "title": "P1",
+    "summary": "複製（Paste） 釋放你體內的“拼接（Spliced）”目標副本。",
+    "page": "267"
+  },
+  {
+    "title": "P9",
+    "summary": "倒帶（Play It Backwards） 拿起一份實體的大規模發行媒體，並向其低語資訊。",
+    "page": "206"
+  },
+  {
+    "title": "P13",
+    "summary": "拖延（Procrastinate） 在任何玩家（包括你自己）擲骰後， 但在他們選擇是否花費“素質保證（Quality Assurances）”前， 你可以選擇在該投擲結果上增加或減少 3 個 3。",
+    "page": "67"
+  },
+  {
+    "title": "P2",
+    "summary": "暫停按鈕（Pause Button） 正如其名，按下任意按鈕，並進行 主動（Initiative） 檢定。",
+    "page": "250"
+  },
+  {
+    "title": "T5",
+    "summary": "戰利品陳列（Trophy Case） 樹已枯，但斧猶記。",
+    "page": "271"
+  },
+  {
+    "title": "T1",
+    "summary": "非常感謝（Thank You So Much） 展示你的感激之情，拿起某樣屬於別人的東西， 並對主人說：“非常感謝。",
+    "page": "207"
+  },
+  {
+    "title": "T4",
+    "summary": "敬啟者（To Whom it May Concern） 他們的年齡由你決定。",
+    "page": "270"
+  },
+  {
+    "title": "T2",
+    "summary": "真是太有趣了 當有人在你附近講話時，說“真是太有趣了”，並擲出氣質 Presence。",
+    "page": "269"
+  },
+  {
+    "title": "T6",
+    "summary": "你好，玩家。",
+    "page": "271"
+  },
+  {
+    "title": "T8",
+    "summary": "定型角色（Typecast） 人群喜歡經典。",
+    "page": "273"
+  },
+  {
+    "title": "T7",
+    "summary": "穩定終於降臨了。",
+    "page": "272"
+  },
+  {
+    "title": "T3",
+    "summary": "我們希望這條資訊能讓你安好，特工！ 你已經非常擅長引導機構的力量，現在獲准了解到關於素質保證的另一個真相：它們比你想像的還要有用！ 像你這樣經驗豐富的特工能夠改變你個人的因果鏈，把歷史素材隨意搭配，創造出任何時刻都完美的背景故事。",
+    "page": "270"
+  },
+  {
+    "title": "Y4",
+    "summary": "你還在玩這個？ 讓某人知道什麼是“不酷的”。",
+    "page": "278"
+  },
+  {
+    "title": "Y1",
+    "summary": "你不該這樣做 當一個物體被用來傷害或羞辱你（如子彈、油漆桶、便條紙等）時，擲活力（Dynamism）。",
+    "page": "286"
+  },
+  {
+    "title": "Y5",
+    "summary": "你最糟糕的自我 打開一個足夠容納目標的容器，然後擲欺瞞（Duplicity）。",
+    "page": "287"
+  },
+  {
+    "title": "Y2",
+    "summary": "親愛的特工， 我們從未有過任何懷疑，顯然你也同樣毫無疑問！ 你已達到外勤工作的巔峰，並且完全配得上我們授予的最高頭銜——Chair。",
+    "page": "286"
+  },
+  {
+    "title": "Y3",
+    "summary": "你是個贏家，寶貝 讓他們的夢想成真。",
+    "page": "287"
+  },
+  {
+    "title": "U4",
+    "summary": "不穩定（Unstable） 你現在可以對普通生物使用“解纏”能力。",
+    "page": "275"
+  },
+  {
+    "title": "U3",
+    "summary": "解纏（Unspool） 所有束縛在你面前都會失去力量。",
+    "page": "275"
+  },
+  {
+    "title": "U2",
+    "summary": "我們曾希望，簡單的一次口頭警告便能讓你調整方向。",
+    "page": "295"
+  },
+  {
+    "title": "U1",
+    "summary": "不可靠的敘述者（Unreliable Narrator） 透過描述來喚起體驗、記憶或感官。",
+    "page": "273"
+  },
+  {
+    "title": "D7",
+    "summary": "當你成功對一名普通目標使用任何“汲取（Drain）”能力後，你可以宣布他們成為你的新門墊（Doormat）。",
+    "page": "238"
+  },
+  {
+    "title": "D3",
+    "summary": "當你目睹一場死亡時，你可以讓死者復生，毫髮無傷。",
+    "page": "211"
+  },
+  {
+    "title": "D4",
+    "summary": "恭喜你，表現尚可，高級助理！ 既然你已經展示了你的能力和投入，我們很高興與你分享專屬的三角機構應用程式的私人邀請以及關於我們研究的異常的更多資訊。",
+    "page": "212"
+  },
+  {
+    "title": "D6",
+    "summary": "當你使用 公開攜帶（Open Carry） 時，你可以用以下後果替換原本的後果列表。",
+    "page": "214"
+  },
+  {
+    "title": "D2",
+    "summary": "調整你的外觀（改變服裝或配飾），然後進行 專業（Professionalism） 檢定。",
+    "page": "211"
+  },
+  {
+    "title": "D5",
+    "summary": "當你消滅（Eliminate）或殺死目標時，你可以釋放該目標的完美複製體作為戰利品（Trophy），並進行 欺瞞（Duplicity） 檢定。",
+    "page": "214"
+  },
+  {
+    "title": "D8",
+    "summary": "夢與故事來自同一片領域，而棲息其中的角色亦然。",
+    "page": "215"
+  },
+  {
+    "title": "D1",
+    "summary": "你可以將強烈的情感與隨意的想法聯繫在一起。",
+    "page": "211"
+  },
+  {
+    "title": "R4",
+    "summary": "反衝（Recoil） 將你的“槍（Gun）”交給某人，並告訴他們隨意開火。",
+    "page": "282"
+  },
+  {
+    "title": "R13",
+    "summary": "近在身後（Right Behind You） 當你使用“夢魘（Nightmare）”時，你的幻象形態可以變成附著於陰影的獨立實體。",
+    "page": "262"
+  },
+  {
+    "title": "R1",
+    "summary": "迎向刀口（Ran Into My Knife） 當某人沒有注意到你或他們周圍的環境時，你可以喊出“停下！快停下！（Wait! Stop!）”並進行 主動（Initiative） 檢定。",
+    "page": "243"
+  },
+  {
+    "title": "R10",
+    "summary": "重播（Rerun） 這永遠不會過時。",
+    "page": "248"
+  },
+  {
+    "title": "R12",
+    "summary": "牛仔之魂（Ride a Cowboy） 如果某物或某人殺死了你，你可以立即占據它們的身體。",
+    "page": "222"
+  },
+  {
+    "title": "R8",
+    "summary": "裝填（Reload） 記錄你殺死或消除（Eliminate）的每一個活體或異常體（Anomalous Target）， 使用以下方式進行追蹤： 🔲 1 🔲 2 🔲 3 🔲 4 🔲 5 🔲 6 🔲 7 當該進度軌道填滿時， 你的六發左輪（Six-Shooter）提供的 3 將恢復至最大值， 並重設軌道。",
+    "page": "261"
+  },
+  {
+    "title": "R11",
+    "summary": "撤回（Retract） 每個人都會犯錯，除了你。",
+    "page": "250"
+  },
+  {
+    "title": "R3",
+    "summary": "朗讀（Read Aloud） 沒人應該被遺忘。",
+    "page": "241"
+  },
+  {
+    "title": "R14",
+    "summary": "撕裂現實（Rip） 伸出手，撕開現實的織布。",
+    "page": "262"
+  },
+  {
+    "title": "R7",
+    "summary": "精煉感官（Refined Senses） 摺疊你的大腦，並微調你的感官器官，使其朝向特定目標最佳化。",
+    "page": "261"
+  },
+  {
+    "title": "R9",
+    "summary": "替代（Replace） 建立一段關係很難，所以不如取代一段已存在的關係。",
+    "page": "261"
+  },
+  {
+    "title": "R15",
+    "summary": "火箭鏈錘（Rocket Watch） 大指針（Big Hand）、小指針（Little Hand）和鐘面（Clock Face）結合在一起， 形成了火箭鏈錘（Rocket Watch），一把威力無比的武器， 由長而堅固的鎖鏈揮舞。",
+    "page": "263"
+  },
+  {
+    "title": "R6",
+    "summary": "刪改（Redact） 有些詞會自然消亡，而有些則被徹底抹去。",
+    "page": "260"
+  },
+  {
+    "title": "R5",
+    "summary": "紅燈（Red Light） 一切都在持續進行。",
+    "page": "210"
+  },
+  {
+    "title": "R2",
+    "summary": "隨機存取記憶（Random Access Memory） 當某人描述一段記憶時，將其存入文件夾。",
+    "page": "259"
+  },
+  {
+    "title": "N2",
+    "summary": "與文化不合 你決定離開。",
+    "page": "245"
+  },
+  {
+    "title": "N1",
+    "summary": "你不能再繼續這條道路，特工。",
+    "page": "244"
+  },
+  {
+    "title": "N3",
+    "summary": "能夠走到這一步，表明你對自己的職業生涯投入了平均水平的努力。",
+    "page": "246"
+  },
+  {
+    "title": "G1",
+    "summary": "玻璃大炮（Glass Cannon） 當 沙暴（Sandstorm） 觸發時，你可以選擇讓爆發出的不是沙子，而是高速飛濺的玻璃碎片。",
+    "page": "220"
+  },
+  {
+    "title": "G9",
+    "summary": "軟體（Gummy） 你的身體現在變得極度柔韌。",
+    "page": "223"
+  },
+  {
+    "title": "G4",
+    "summary": "銳眼（Good Eye） 你現在可以使用 “速拔（Quick Draw）” 來保護任何你能感知到的附近目標，只要你能同時看到他們和試圖傷害他們的威脅。",
+    "page": "222"
+  },
+  {
+    "title": "G3",
+    "summary": "你持續達成我們的期望！ 中層需要管理，而沒有哪個組織比我們更具“中層”。",
+    "page": "220"
+  },
+  {
+    "title": "G6",
+    "summary": "綠手指（Green Thumb） 專注於附近的一株植物，進行氣質（Presence）檢定。",
+    "page": "222"
+  },
+  {
+    "title": "G7",
+    "summary": "突破重塑（Groundbreaking） 慶祝某人的華麗重塑。",
+    "page": "222"
+  },
+  {
+    "title": "G8",
+    "summary": "我們沒有多少時間了，三角機構不會容忍你的力量繼續增長。",
+    "page": "223"
+  },
+  {
+    "title": "G2",
+    "summary": "天知道我在幹什麼（God Forbid I Do Anything） 無論你做什麼，都會被視為平常、合理的。",
+    "page": "220"
+  },
+  {
+    "title": "G5",
+    "summary": "Gooey 你的身體、衣物、攜帶的補給物資（Requisitions）和個人物品都可以隨時液化，並在無痛無代價的情況下恢復正常。",
+    "page": "222"
+  },
+  {
+    "title": "B1",
+    "summary": "直接操控生物體 你現在可以直接對活體目標使用 強制透視（Forced Perspective）。",
+    "page": "205"
+  },
+  {
+    "title": "B9",
+    "summary": "竊聽誓約 接受某人的承諾，然後進行 欺瞞（Subtlety） 檢定。",
+    "page": "206"
+  },
+  {
+    "title": "B11",
+    "summary": "當一個普通目標對你感到不滿、憤怒或敵對時，對他們說：“今天是我的生日！” 然後進行 共情（Empathy） 檢定。",
+    "page": "207"
+  },
+  {
+    "title": "B4",
+    "summary": "大指針（Big Hand） 你創造並獲得了一件強大的神器：大指針（Big Hand）。",
+    "page": "205"
+  },
+  {
+    "title": "B7",
+    "summary": "夢魘（Bogeyman） 你將在那些被你糾纏過的人心中永遠留下陰影。",
+    "page": "206"
+  },
+  {
+    "title": "B3",
+    "summary": "他們難道沒聽過那些故事嗎？ 如果你禮貌地向某人請求任何形式的幫助，而他們拒絕了你，你可以自動啟用以下效果，無需進行檢定： 借用（Borrow） 的 “成功時” 效果 竊取（Steal） 的 “當獲得 6 個或更多的 3 時” 效果 -- 如果你想啟用更多的 Borrow 效果： 你可以進行一次欺瞞（Subtlety）檢定，並消耗任何擲出的 3 來觸發額外效果。",
+    "page": "205"
+  },
+  {
+    "title": "B6",
+    "summary": "掌控數字通路 你能夠深入設備的螢幕或顯示器，成為電子數據的化身。",
+    "page": "206"
+  },
+  {
+    "title": "B8",
+    "summary": "如果你知道目標在思考自己時使用的名字，你可以無視距離對他們使用你的異常能力（Anomaly Abilities）。",
+    "page": "206"
+  },
+  {
+    "title": "B5",
+    "summary": "誓約束縛（Binding Vow） 在你的存在下，言語本身將承載極大的重量。",
+    "page": "206"
+  },
+  {
+    "title": "B2",
+    "summary": "時間信標 用未來的努力來彌補今日的問題。",
+    "page": "205"
+  },
+  {
+    "title": "B10",
+    "summary": "任何處於 “副職賦權（Deputize）” 後果影響下的目標，將具備以下特性： 除非你主動解除，他們永遠不會失去這些效果。",
+    "page": "207"
+  },
+  {
+    "title": "M12",
+    "summary": "我的傑作（My Masterpiece） 當你使用“那邊是什麼？（What’s That Over There?）”時，你可以創造任何物體， 無論材料或規格如何，只要你能想像得到，包括抽象概念（如：“堅不可摧的保險箱”、“最好的冰淇淋”）。",
+    "page": "244"
+  },
+  {
+    "title": "M9",
+    "summary": "鏡面（Mirror） 用手指在空氣中繪製形狀，並進行 欺瞞（Duplicity） 檢定。",
+    "page": "241"
+  },
+  {
+    "title": "M7",
+    "summary": "模仿（Mimic） 你對自己聲音的掌控延展至所有聲音的掌控。",
+    "page": "204"
+  },
+  {
+    "title": "M4",
+    "summary": "流放於畫中（Marooned） 藝術是一座監獄，而你是它的新任典獄長。",
+    "page": "241"
+  },
+  {
+    "title": "M6",
+    "summary": "融合（Meld） 你的血肉可以與任何人的血肉相容。",
+    "page": "237"
+  },
+  {
+    "title": "M3",
+    "summary": "讓自己有用（Make Yourself Useful） 觸碰一個普通人或物體，並進行 活力（Dynamism） 檢定。",
+    "page": "241"
+  },
+  {
+    "title": "M1",
+    "summary": "魔法護甲（Magic Armor） 活體護甲（Living Armor） 現在無法被移除，除非是由其他特工（Agents）操作。",
+    "page": "240"
+  },
+  {
+    "title": "M11",
+    "summary": "肌肉密度（Muscle Density） 你可以在不投擲骰子的情況下，自動觸發“吞噬星辰（Swallowing a Star）”的成功效果。",
+    "page": "243"
+  },
+  {
+    "title": "M8",
+    "summary": "你的思維因不斷重塑而永久改變。",
+    "page": "243"
+  },
+  {
+    "title": "M2",
+    "summary": "讓我的怪獸成長（Make My Monster Grow） 你可以變大，非常大！大聲吶喊，並進行 堅持（Persistence） 檢定。",
+    "page": "240"
+  },
+  {
+    "title": "M5",
+    "summary": "假面舞會（Masquerade） 當你進行“戲劇術（Dramaturg）”檢定時， 你的面具（Masks）不再局限於附身沉睡者（Sleepers）， 它們可以創造屬於自己的身體，並賦予其中的人格以實體形態。",
+    "page": "215"
+  },
+  {
+    "title": "M10",
+    "summary": "還記得我嗎？（Miss Me?） 你像影子一樣難以擺脫。",
+    "page": "243"
+  }
+]

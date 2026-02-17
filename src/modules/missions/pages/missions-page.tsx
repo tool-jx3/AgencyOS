@@ -29,7 +29,7 @@ import { GripVertical } from 'lucide-react'
 const missionSchema = z.object({
   code: z.string().min(1),
   name: z.string().min(1),
-  type: z.enum(['收容', '清扫', '市场破坏', '其他']),
+  type: z.enum(['containment', 'cleanup', 'disruption', 'other']),
   status: z.enum(['planning', 'active', 'debrief', 'archived']),
   chaos: z.number(),
   looseEnds: z.number(),
@@ -176,7 +176,7 @@ export function MissionsPage() {
   const createDefaultMissionValues = (): MissionFormValues => ({
     code: 'MSN-019',
     name: '',
-    type: '收容',
+    type: 'containment',
     status: 'planning',
     chaos: 0,
   looseEnds: 0,
@@ -221,11 +221,12 @@ export function MissionsPage() {
   const startEditMission = (missionId: string) => {
     const target = missions.find((item) => item.id === missionId)
     if (!target) return
+    
     setEditingMissionId(missionId)
     form.reset({
       code: target.code,
       name: target.name,
-      type: target.type,
+      type: missionTypeKey(target.type),
       status: target.status,
   chaos: target.chaos,
   looseEnds: target.looseEnds,
@@ -340,10 +341,10 @@ export function MissionsPage() {
           <label className="text-xs uppercase tracking-[0.3em] text-agency-muted">
             {t('missions.form.type')}
             <select className="mt-1 w-full border border-agency-border bg-agency-ink/60 px-3 py-2 text-sm text-agency-cyan rounded-xl win98:rounded-none" {...form.register('type')}>
-              <option value="收容">{t('missions.types.containment')}</option>
-              <option value="清扫">{t('missions.types.cleanup')}</option>
-              <option value="市场破坏">{t('missions.types.disruption')}</option>
-              <option value="其他">{t('missions.types.other')}</option>
+              <option value="containment">{t('missions.types.containment')}</option>
+              <option value="cleanup">{t('missions.types.cleanup')}</option>
+              <option value="disruption">{t('missions.types.disruption')}</option>
+              <option value="other">{t('missions.types.other')}</option>
             </select>
           </label>
           <label className="text-xs uppercase tracking-[0.3em] text-agency-muted">

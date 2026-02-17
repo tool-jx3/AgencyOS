@@ -5,7 +5,7 @@ import { levenshtein } from '@/lib/utils'
 import type { FC } from 'react'
 
 // Import the pre-made JSON file. The path navigates up to the project root then into docs.
-import coreRules from '../../../../docs/CoreRule.json'
+import coreRules from '../../../../docs/CoreRule.zh-TW.json'
 
 type RuleEntry = {
   title: string

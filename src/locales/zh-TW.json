@@ -1,0 +1,611 @@
+{
+  "app": {
+    "title": "Agency OS",
+    "nav": {
+      "dashboard": "儀錶板",
+      "agents": "特工檔案",
+      "missions": "任務控制",
+      "anomalies": "異常體庫",
+      "requisitions": "申領物庫",
+      "reports": "任務報告",
+      "tracks": "自訂軌道",
+      "settings": "系統設置",
+      "rules": "規則速查",
+      "notes": "經理筆記"
+    },
+    "common": {
+      "edit": "編輯",
+      "editing": "編輯中",
+      "cancelEdit": "取消編輯",
+      "cancel": "取消",
+      "save": "保存",
+      "delete": "刪除",
+      "status": "狀態",
+      "tags": "標籤",
+      "export": "導出內容",
+      "import": "導入內容",
+      "importing": "導入中…",
+      "chaos": "混沌",
+      "current": "當前",
+      "looseEnds": "散逸端",
+      "session": "SESSION",
+      "nextBriefing": "NEXT BRIEFING",
+      "weather": "WEATHER",
+      "weatherRules": {
+        "startChaos": "起始混沌",
+        "weatherEvent": "天氣事件",
+        "restriction": "分部限制（可累積)",
+        "rules": {
+          "0": { "startChaos": "0", "weatherEvent": "0", "restriction": "僅限機構僱傭條款所規定的內容。" },
+          "11": { "startChaos": "5", "weatherEvent": "1", "restriction": "在看似正常的對話中，特工們的人際關係會自發地提醒他們機構的職責以及減少散逸端的重要性。" },
+          "22": { "startChaos": "10", "weatherEvent": "2", "restriction": "要獲得三重升華的效果，特工必須發表一段簡短的演說，重申他們致力於清除散逸端和穩定現實的決心。" },
+          "33": { "startChaos": "15", "weatherEvent": "3", "restriction": "在進行任何擲骰前，特工都必須（大聲或以等效方式）數到3。" },
+          "44": { "startChaos": "20", "weatherEvent": "4", "restriction": "在散逸端數量降至44以下前，特工不再有資格獲得MVP。" },
+          "55": { "startChaos": "25", "weatherEvent": "5", "restriction": "向特工們宣讀以下內容：“若散逸端數量達到66，所有特工的契約都將被終止。如果你們無法通過任務減少此數量，就必須額外加班：從所有工作/生活平衡條的末尾劃掉一個格子，以自行清除6個散逸端。”" },
+          "66": { "startChaos": "無", "weatherEvent": "無", "restriction": "當前任務結束時，在役的外勤小隊將被強制退休。他們必須從可用的退休選項中選擇一個。如果沒有，他們將被送往收容庫。該管轄區的散逸端數量將減少11個，每有一名特工使用其職能提供的退休選項，便額外減少11個。" },
+          "77": { "startChaos": "無", "weatherEvent": "無", "restriction": "崩解即將開始。為避免此事，該分部的管轄區將被從存在中抹除。[前往： W7]" }
+        }
+      },
+      "snapshot": "數據快照",
+      "divisionName": "分部名稱",
+      "divisionCode": "Session / 代號",
+      "tagsPlaceholder": "標籤（用 / 分隔）",
+      "importSuccess": "導入完成，數據已更新。",
+      "importError": "導入失敗，請檢查檔案格式。",
+      "exportSuccess": "已導出當前快照。",
+      "note": "備註",
+      "recordLog": "記錄日誌",
+      "submit": "提交",
+      "update": "更新",
+      "clickToEdit": "點擊編輯"
+    },
+    "import": {
+      "requisitionsTitle": "導入申領物數據",
+      "requisitionsDescription": "檢測到快照中包含 {{count}} 條申領物數據。是否同時導入？",
+      "includeRequisitions": "導入申領物數據",
+      "includeRequisitionsOverwrite": "導入並覆蓋申領物",
+      "includeRequisitionsAppend": "導入並補充申領物",
+      "skipRequisitions": "跳過，僅導入戰役數據"
+    }
+  },
+  "notes": {
+    "description": "管理您的任務筆記和情報。",
+    "create": "新建筆記",
+    "newNoteTitle": "新筆記",
+    "empty": "暫無筆記。創建一個開始記錄。",
+    "untitled": "無標題筆記",
+    "noSummary": "未提供摘要。",
+    "lastModified": "最後修改",
+    "deleteConfirm": "確定要刪除這條筆記嗎？",
+    "title": "標題",
+    "titlePlaceholder": "輸入筆記標題...",
+    "summary": "摘要",
+    "summaryPlaceholder": "筆記簡要說明...",
+    "content": "內容",
+    "contentPlaceholder": "在此輸入 Markdown 或 HTML 內容...",
+    "editor": {
+      "bold": "加粗",
+      "italic": "斜體",
+      "colorRed": "紅色",
+      "colorBlue": "藍色",
+      "colorYellow": "黃色",
+      "colorBlack": "黑色",
+      "fontMono": "等寬字體",
+      "fontSans": "無襯線字體",
+      "markdownMode": "Markdown",
+      "edit": "編輯",
+      "preview": "預覽",
+      "split": "並排",
+      "contentPlaceholder": "在這裡編輯 Markdown..."
+    }
+  },
+  "dashboard": {
+    "chaosPool": "混沌池",
+    "chaosHint": "領域中3以內免費，超過3點消耗變為1/3",
+    "looseEnds": "散逸端",
+    "weatherHint": "注意天氣",
+    "mvp": "MVP",
+    "mvpHint": "嘉獎最多；並列時申誡最少者優先",
+    "watchlist": "觀察期",
+    "watchlistHint": "申誡最多；並列時嘉獎最少者優先",
+    "none": "—",
+    "noActiveMission": "無進行中任務",
+    "currentMission": "當前任務",
+    "noMission": "暫無任務",
+    "standby": "待機",
+    "missionCode": "任務代號", 
+    "missionType": "類型",
+    "scheduledDate": "計劃日期",
+    "optionalHint": "可選目標提示",
+    "nextMission": "下一任務",
+    "tbd": "待定",
+    "code": "代號",
+    "expectedAgents": "預計參與特工",
+    "goals": "目標",
+    "briefingUpdate": "簡報更新時間",
+    "anomalyMonitor": "異常體監控",
+    "registered": "已登記 {{count}} 項",
+    "viewContainment": "查看收容庫",
+    "domain": "領域",
+    "realityRequestsFailed": "現實變更請求失敗次數",
+    "realityRequestsFailedHint": "現實變更請求失敗的次數",
+    "currentGeneralManager": "當前值班總經理",
+    "currentGeneralManagerHint": "點擊編輯以修改當前值班總經理",
+    "dataStats": {
+      "open": "數據統計",
+      "title": "數據統計",
+      "charts": {
+        "looseEnds": "每任務散逸端",
+        "agentAwards": "現役特工與嘉獎",
+        "agentReprimands": "現役特工與申誡",
+        "anomaliesStatus": "異常體狀態分布"
+      }
+      ,
+      "noData": "暫無數據可顯示"
+    }
+  },
+  "agents": {
+    "title": "特工列表",
+    "subtitle": "人力資源檔案",
+    "create": "註冊新特工",
+    "edit": "編輯檔案",
+    "awardsDelta": "嘉獎",
+    "reprimandsDelta": "申誡",
+    "deleteConfirm": "確認刪除特工「{{name}}」？",
+    "settleDeltas": "結算本任務嘉獎/申誡",
+    "settleConfirm": "確認將本次任務的嘉獎/申誡增量結算入總和？此操作會清空所有特工的本任務增量。",
+    "form": {
+      "codename": "代號",
+      "codenamePlaceholder": "請輸入代號",
+      "arcAnomaly": "異常",
+      "arcReality": "現實",
+      "arcRole": "職能",
+      "arcAnomalyf": "異常", 
+      "arcRealityf": "現實",
+      "arcRolef": "職能",
+      "awards": "嘉獎",
+      "reprimands": "申誡",
+      "missionDelta": "本任務嘉獎/申誡",
+      "status": "狀態",
+      "cancel": "取消編輯",
+      "submit": "輸入特工",
+      "update": "保存特工",
+      "qaLabel": "QA 當前/上限"
+    },
+    "stats": {
+      "focus": "專注",
+      "deceit": "欺瞞",
+      "vitality": "活力",
+      "empathy": "共情",
+      "initiative": "主動",
+      "resilience": "堅毅",
+      "presence": "氣場",
+      "expertise": "專業",
+      "mystique": "詭秘"
+    },
+    "statusOptions": {
+      "active": "現役",
+      "resting": "休整",
+      "retired": "退役",
+      "dead": "陣亡",
+      "pending": "待定"
+    },
+    "claims": {
+      "title": "申領物記錄",
+      "count": "當前特工共 {{count}} 條",
+      "itemName": "物品名稱",
+      "itemNamePlaceholder": "例如：資訊披露協議",
+      "category": "類別",
+      "categoryPlaceholder": "收容裝備 / 後勤物資",
+      "reason": "用途",
+      "reasonPlaceholder": "簡要寫明任務與用途",
+      "reasonDefault": "未填寫用途",
+      "addClaim": "添加申領物",
+      "history": "歷史記錄",
+      "uncategorized": "未分類",
+      "status": "狀態",
+      "pending": "待審核",
+      "approved": "已批准",
+      "rejected": "已拒絕",
+      "selectFromLibrary": "從申領物庫選擇",
+      "selectPlaceholder": "-- 或手動輸入 --"
+    },
+    "editing": "編輯中",
+    "toast": {
+      "created": "特工「{{name}}」已創建",
+      "updated": "特工「{{name}}」已更新",
+      "deleted": "特工「{{name}}」已刪除"
+    }
+  },
+  "missions": {
+    "title": "任務列表",
+    "subtitle": "任務控制台",
+    "create": "發布新任務",
+    "edit": "編輯任務",
+    "deleteConfirm": "確認刪除任務「{{code}} · {{name}}」？相關日誌會一併移除。",
+    "currentMission": "當前任務",
+    "realityRequestsFailedLabel": "現實變更請求失敗次數",
+    "chaosAdjust": "混沌調整",
+    "looseEndsAdjust": "散逸端調整",
+    "realityRequestsFailedAdjust": "現實變更請求失敗次數調整",
+    "defaultNote": "手動調整",
+    "saveMission": "保存任務",
+    "createMission": "創建任務",
+    "form": {
+      "code": "任務代號",
+      "name": "名稱",
+      "type": "類型",
+      "status": "狀態",
+      "chaos": "混沌",
+      "looseEnds": "散逸端",
+      "realityRequestsFailed": "現實變更請求失敗次數",
+      "date": "日期",
+      "optionalHint": "可選目標提示",
+      "expectedAgents": "預計參與特工",
+      "goalsSummary": "任務目標概要",
+      "cancel": "取消編輯",
+      "submit": "輸入任務",
+      "update": "保存任務"
+    },
+    "table": {
+      "code": "代號",
+      "name": "名稱",
+      "type": "類型",
+      "status": "狀態",
+      "date": "日期",
+      "actions": "操作"
+    },
+    "types": {
+      "containment": "異常體回收",
+      "cleanup": "清掃行動",
+      "disruption": "市場破壞",
+      "other": "其他"
+    },
+    "statusOptions": {
+      "planning": "籌備",
+      "active": "進行中",
+      "debrief": "結算",
+      "archived": "歸檔"
+    },
+    "toast": {
+      "created": "任務「{{name}}」已創建",
+      "updated": "任務「{{name}}」已更新",
+      "deleted": "任務「{{name}}」已刪除"
+    }
+  },
+  "anomalies": {
+    "title": "異常體總覽",
+    "subtitle": "收容庫",
+    "deleteConfirm": "確認刪除異常體「{{name}}」？",
+    "saveAnomaly": "保存異常體",
+    "createAnomaly": "輸入異常體",
+    "form": {
+      "codename": "代號",
+      "focus": "焦點",
+      "domain": "領域",
+      "status": "狀態",
+      "cancel": "取消編輯",
+      "submit": "輸入異常體",
+      "update": "保存異常體"
+    },
+    "card": {
+      "focus": "焦點",
+      "domain": "領域"
+    },
+    "statusOptions": {
+      "active": "活躍",
+      "contained": "已收容",
+      "neutralized": "已中和",
+      "escaped": "已逃脫"
+    },
+    "editing": "編輯中"
+  },
+  "reports": {
+    "title": "結算與導出",
+    "subtitle": "任務報告",
+    "pending": "待完成報告",
+    "noPending": "暫無待結算任務。",
+    "archived": "歸檔報告",
+    "noArchived": "尚未歸檔報告。",
+    "logs": "任務事件日誌",
+    "noLogs": "暫無日誌。",
+    "type": "類型",
+    "date": "日期",
+    "lastUpdate": "最後更新"
+  },
+  "rules": {
+    "title": "規則速查",
+    "description": "通過條目標題、摘要或頁碼快速尋找規則要點（僅本地匯總）。",
+    "placeholder": "搜索規則（標題/關鍵字/頁碼）...",
+    "noResults": "未找到符合條件的規則條目。"
+  },
+  "tracks": {
+    "title": "自訂軌道管理",
+    "subtitle": "自訂軌道",
+    "create": "新建軌道",
+    "empty": "尚未創建任何軌道。先在上方創建一條自訂軌道吧。",
+    "form": {
+      "name": "名稱",
+      "namePlaceholder": "例如：觀察日程 / 特殊流程",
+      "color": "顏色",
+      "count": "複選框數量",
+      "submit": "創建軌道"
+    },
+    "item": {
+      "colorLabel": "顏色",
+      "checkboxCount": "複選框數量",
+      "deleteTrack": "刪除軌道",
+      "nodeLabelPlaceholder": "節點標籤",
+      "delete": "刪除",
+      "deleteConfirm": "確認刪除軌道？"
+    }
+  },
+  "settings": {
+    "title": "系統設置",
+    "description": "配置 AgencyOS 的外觀與行為。",
+    "theme": {
+      "title": "界面主題",
+      "night": "賽博",
+      "day": "機構",
+      "win98": "Win98",
+      "retro": "復古",
+      "fluent": "現代",
+      "siphon": "賽風",
+      "win98TitleBarColor": "Win98 標題欄顏色",
+      "dayFlatStyle": "扁平化風格（移除陰影和圓角）",
+      "colors": {
+        "blue": "經典藍",
+        "red": "機構紅"
+      }
+    },
+    "language": {
+      "title": "語言設定"
+    },
+    "instructions": {
+      "title": "使用說明",
+      "intro": "AgencyOS 是專為三角機構設計的戰役管理工具。作為總經理（GM），你可以使用此工具追蹤特工狀態、任務進度以及異常體收容情況。",
+      "dashboard": "儀錶板：概覽當前戰役的關鍵指標。",
+      "agents": "特工檔案：管理玩家角色的狀態、傷害與壓力。",
+      "missions": "任務控制：追蹤當前任務目標與完成度。",
+      "persistence": "數據持久化：所有戰役數據自動保存在本地瀏覽器中。請定期導出快照以防數據遺失。"
+    },
+    "management": {
+      "title": "設置管理",
+      "description": "導入或導出您的個性化設置（如主題偏好）。此操作不會影響戰役數據。",
+      "exportSettings": "導出設置",
+      "importSettings": "導入設置"
+    },
+    "exportSuccess": "設置已導出。",
+    "importSuccess": "設置已導入。",
+    "importError": "導入失敗：檔案格式錯誤。",
+    "community": {
+      "title": "開源社區",
+      "description": "AgencyOS 是一個開源項目。歡迎各位總經理參與代碼貢獻，提交 Bug 回饋或功能建議。",
+      "visitGithub": "訪問 GitHub 倉庫"
+    }
+    ,
+    "notes": {
+      "title": "筆記",
+      "description": "配置筆記編輯器的行為和渲染方式。",
+      "allowHtml": "在筆記中啟用 HTML 元素"
+    }
+    ,
+    "dashboard": {
+      "readOnlyStyle": "儀錶板只讀樣式",
+      "readOnlyStyleHint": "開啟後，儀錶板會隱藏卡片的加減按鈕，但仍可點擊數字進行編輯。"
+    },
+    "emergency": {
+      "title": "緊急事態協議",
+      "description": "啟用“緊急事態”異常實體集成。",
+      "status": {
+        "active": "已啟用",
+        "inactive": "未啟用"
+      },
+      "llmConfig": {
+        "title": "LLM 配置",
+        "apiUrl": "API 地址",
+        "model": "模型名稱",
+        "apiKey": "API 金鑰"
+      },
+      "permissions": {
+        "title": "權限控制",
+        "readDom": "讀取頁面內容",
+        "writeDom": "修改界面 (樣式與文本)",
+        "writeCampaign": "修改戰役數據（啟用前請三思！）",
+        "writeSettings": "修改系統設置"
+      },
+      "automation": {
+        "title": "自動化",
+        "pollingInterval": "輪詢間隔（秒，0 為禁用）",
+        "description": "設置後，緊急事態將每隔 X 秒自動觀察頁面並採取行動。注意！這可能引起非常壞的後果！"
+      },
+      "save": "保存配置",
+      "saved": "配置已保存"
+    }
+  },
+  "desktop": {
+    "notepad": {
+      "title": "我的手冊1998：專業版 - Untitled.txt",
+      "placeholder": "在此輸入筆記..."
+    },
+    "schedule": {
+      "title": "個人日程表 (只讀)",
+      "description": "請輸入待辦事項以供系統審核與歸檔：",
+      "placeholder": "例如：下午3點與異常體喝茶...",
+      "submit": "提交日程",
+      "processing": "處理中...",
+      "optimizing": "正在最佳化日程...",
+      "archived": "日程已由 [REDACTED] 歸檔。"
+    },
+    "commendation": {
+      "title": "嘉獎評級申請系統 v1.0",
+      "editorTitle": "現役特工嘉獎/申誡",
+      "agent": "特工代號",
+      "noActiveAgents": "暫無現役特工",
+      "hint": "調整後自動保存 · 使用特工頁面結算",
+      "count": "已提交的申請數量：",
+      "submit": "提交嘉獎申請",
+      "feedbacks": {
+        "0": "申請已提交...",
+        "1": "正在排隊...",
+        "2": "表格 27B/6 缺失...",
+        "3": "主管正在午休...",
+        "4": "系統繁忙...",
+        "5": "已記錄在案...",
+        "6": "獲得口頭表揚（無實質獎勵）",
+        "7": "申請被拒絕：權限不足",
+        "8": "申請被拒絕：理由不充分",
+        "9": "申請被拒絕：字跡潦草"
+      }
+    },
+    "emergency": {
+      "title": "安全收件箱 (5級)",
+      "noSelection": "請選擇一封郵件以閱讀...",
+      "noMails": "收件箱為空",
+      "addMail": "新建郵件",
+      "resetDefaults": "重設為默認",
+      "editMode": "編輯模式",
+      "newMail": {
+        "subject": "新郵件",
+        "body": "在此輸入郵件內容..."
+      },
+      "form": {
+        "subject": "主題",
+        "from": "發件人",
+        "to": "收件人",
+        "date": "日期",
+        "icon": "圖示",
+        "body": "正文"
+      },
+      "icons": {
+        "mail": "普通郵件",
+        "alert": "警告",
+        "warning": "危險"
+      },
+      "mail1": {
+        "subject": "警告：收容失效",
+        "body": "檢測到 [數據刪除] 區域發生收容失效。\n\n請所有人員立即前往 [已編輯] 避難所。\n\n這不是演習。\n重複，這不是演習。"
+      },
+      "mail2": {
+        "subject": "關於週五的冷霜凍優格派對",
+        "body": "致所有員工：\n\n由於 [REDACTED] 的意外逃逸，本週五的冷霜凍優格派對取消。\n\n另外，如果看到任何會說話的冷霜凍優格，請勿食用並立即上報。"
+      },
+      "mail3": {
+        "subject": "不要看月亮",
+        "body": "不要看月亮。\n不要看月亮。\n不要看月亮。\n不要看月亮。\n[系統攔截：異常精神危害]"
+      }
+    },
+    "chaos": {
+      "title": "混沌掌控者",
+      "currentMission": "當前任務",
+      "noMission": "無任務",
+      "noMissionHint": "請先在任務控制台創建一個任務",
+      "realityFailed": "現實變更失敗",
+      "adjustNote": "快速調整",
+      "hint": "調整會自動保存並記錄日誌"
+    },
+    "icons": {
+      "manual": "我的手冊1998：專業版",
+      "antivirus": "常規防毒軟體",
+      "emergency": "緊急處理",
+      "commendation": "嘉獎評級",
+      "chaos": "混沌掌控者",
+      "schedule": "個人日程表"
+    },
+    "taskbar": {
+      "start": "工作",
+      "emergency": "常規防毒軟體"
+    },
+    "antivirusWarning": {
+      "title": "緊急事態協議未啟用",
+      "description": "此功能目前未啟用。要使常規防毒軟體發揮作用，請在設置中啟用“{{protocol}}”。",
+      "openSettings": "打開設置"
+    },
+    "startMenu": {
+      "agencyOS": "Agency OS 98",
+      "logoff": "註銷...",
+      "run": "運行...",
+      "settings": "設置"
+    },
+    "login": {
+      "title": "Agency OS 安全登錄",
+      "username": "使用者名稱",
+      "password": "密碼",
+      "submit": "登錄",
+      "loggingOff": "正在註銷...",
+      "loggingIn": "正在登錄..."
+    }
+  },
+  "requisitions": {
+    "title": "申領物庫",
+    "subtitle": "物資管理終端",
+    "create": "輸入新申領物",
+    "editing": "編輯申領物",
+    "deleteConfirm": "確認刪除申領物「{{name}}」？",
+    "empty": "暫無申領物記錄",
+    "emptyHq": "暫無總部申領物",
+    "emptyBranch": "暫無分部申領物",
+    "searchPlaceholder": "搜索名稱、描述、條件...",
+    "showImages": "顯示圖片",
+    "dataCenter": "數據中心",
+    "export": "導出",
+    "loadDefaults": "載入默認數據",
+    "loadDefaultsConfirm": "確認載入官方默認申領物數據？這會追加到現有數據中。",
+    "factoryReset": "恢復出廠設置",
+    "factoryResetConfirm": "⚠️ 警告：這將刪除所有申領物數據！確定繼續嗎？",
+    "exportJson": "導出當前列表 (JSON)",
+    "copyToClipboard": "複製到剪貼簿",
+    "importJson": "導入數據",
+    "importPlaceholder": "在此黏貼 JSON 數據...",
+    "importAppend": "補充導入",
+    "importOverwrite": "覆蓋導入",
+    "importOverwriteConfirm": "確定覆蓋當前所有數據？",
+    "currency": {
+      "awards": "嘉獎",
+      "reprimands": "申誡"
+    },
+    "source": {
+      "hq": "三聯城總部",
+      "branch": "分部提供",
+      "siphon": "Siphon的商店"
+    },
+    "sections": {
+      "hq": "三聯城總部申領物",
+      "branch": "分部提供申領物",
+      "siphon": "Siphon的商店"
+    },
+    "card": {
+      "condition": "獲取條件",
+      "purchasedBy": "已購買特工"
+    },
+    "form": {
+      "name": "申領物名稱",
+      "namePlaceholder": "輸入名稱",
+      "source": "來源歸屬",
+      "branchName": "分部名稱",
+      "branchNamePlaceholder": "例如：椰汁城分部",
+      "prices": "花費",
+      "addPrice": "添加價格",
+      "priceLabelPlaceholder": "標籤（如：租賃/購買）",
+      "image": "圖片",
+      "uploadImage": "上傳圖片",
+      "description": "效果描述",
+      "descriptionPlaceholder": "輸入申領物的效果描述...",
+      "condition": "獲取條件",
+      "conditionPlaceholder": "可選：特殊獲取條件",
+      "purchasedBy": "已購買特工",
+      "purchasedByPlaceholder": "可選：記錄購買者"
+    },
+    "toast": {
+      "created": "申領物「{{name}}」已創建",
+      "updated": "申領物「{{name}}」已更新",
+      "deleted": "申領物「{{name}}」已刪除",
+      "exported": "數據已導出",
+      "imported": "數據導入成功",
+      "importError": "導入失敗：無效的 JSON 數據",
+      "copied": "已複製到剪貼簿",
+      "defaultsLoaded": "已載入默認申領物數據",
+      "factoryReset": "已恢復出廠設置"
+    }
+  }
+}

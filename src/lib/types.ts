@@ -14,19 +14,19 @@ export type ID = string
 
 export type CampaignStatus = 'active' | 'paused' | 'ended'
 export type AgentStatus = 'active' | 'resting' | 'retired' | 'dead' | 'pending'
-export type MissionType = '收容' | '清扫' | '市场破坏' | '其他'
+export type MissionType = 'containment' | 'cleanup' | 'disruption' | 'other'
 export type MissionStatus = 'planning' | 'active' | 'debrief' | 'archived'
 
 export const QA_CATEGORIES = [
-  { key: 'focus', label: '专注' },
-  { key: 'deceit', label: '欺瞒' },
+  { key: 'focus', label: '專注' },
+  { key: 'deceit', label: '欺瞞' },
   { key: 'vitality', label: '活力' },
   { key: 'empathy', label: '共情' },
-  { key: 'initiative', label: '主动' },
-  { key: 'resilience', label: '坚毅' },
-  { key: 'presence', label: '气场' },
-  { key: 'expertise', label: '专业' },
-  { key: 'mystique', label: '诡秘' },
+  { key: 'initiative', label: '主動' },
+  { key: 'resilience', label: '堅毅' },
+  { key: 'presence', label: '氣場' },
+  { key: 'expertise', label: '專業' },
+  { key: 'mystique', label: '詭秘' },
 ] as const
 
 export type QAKey = (typeof QA_CATEGORIES)[number]['key']

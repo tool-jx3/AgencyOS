@@ -3,6 +3,7 @@ import { initReactI18next } from 'react-i18next';
 import LanguageDetector from 'i18next-browser-languagedetector';
 
 import zhCN from '../locales/zh-CN.json';
+import zhTW from '../locales/zh-TW.json';
 import enUS from '../locales/en-US.json';
 
 i18n
@@ -13,11 +14,14 @@ i18n
       'zh-CN': {
         translation: zhCN,
       },
+      'zh-TW': {
+        translation: zhTW,
+      },
       'en-US': {
         translation: enUS,
       },
     },
-    fallbackLng: 'zh-CN',
+    fallbackLng: 'zh-TW',
     interpolation: {
       escapeValue: false,
     },

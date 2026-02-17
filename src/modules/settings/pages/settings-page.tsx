@@ -98,6 +98,19 @@ export function SettingsPage() {
         </h2>
         <div className="grid gap-4 sm:grid-cols-3">
           <button
+            onClick={() => changeLanguage('zh-TW')}
+            className={cn(
+              "flex flex-col items-center justify-center gap-3 border p-4 transition-all hover:border-agency-cyan hover:bg-agency-cyan/5",
+              i18n.language === 'zh-TW' 
+                ? "border-agency-cyan bg-agency-cyan/10 text-agency-cyan" 
+                : "border-agency-border text-agency-muted",
+              isWin98 ? "rounded-none" : "rounded-xl"
+            )}
+          >
+            <span className="text-2xl">🇹🇼</span>
+            <span className="text-sm font-medium">繁體中文</span>
+          </button>
+          <button
             onClick={() => changeLanguage('zh-CN')}
             className={cn(
               "flex flex-col items-center justify-center gap-3 border p-4 transition-all hover:border-agency-cyan hover:bg-agency-cyan/5",
