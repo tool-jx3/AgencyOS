@@ -5,7 +5,7 @@ describe('mission slice adjust realityRequestsFailed', () => {
   it('adjusts realityRequestsFailed and creates a log', () => {
     // initialize store
     useCampaignStore.setState({
-      missions: [{ id: 'msn-test', code: 'MSN-TEST', name: 'Test', type: '其他', status: 'active', chaos: 0, looseEnds: 0, scheduledDate: new Date().toISOString(), realityRequestsFailed: 2 }],
+      missions: [{ id: 'msn-test', code: 'MSN-TEST', name: 'Test', type: 'other', status: 'active', chaos: 0, looseEnds: 0, scheduledDate: new Date().toISOString(), realityRequestsFailed: 2 }],
       logs: [],
     })
 
